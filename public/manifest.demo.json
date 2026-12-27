@@ -1,0 +1,467 @@
+{
+  "generated_at": "2026-12-27T00:00:00",
+  "museum": {
+    "title": "去波江座",
+    "subtitle": "星际拓荒 × 挽救计划 声画典藏展（开源演示版）",
+    "tagline": "穿过 22 分钟的星系循环与 12 光年的深空孤旅，用好奇心与旋律回应宇宙的沉默。",
+    "total_exhibits": 6,
+    "total_tracks": 3,
+    "total_comments": 6
+  },
+  "spoiler_levels": [
+    { "code": "S0", "rank": 0, "label": "无剧透", "desc": "适合初次启航的旅人" },
+    { "code": "S1", "rank": 1, "label": "轻度探索", "desc": "包含星球风貌与基础设定" },
+    { "code": "S2", "rank": 2, "label": "深入档案", "desc": "包含核心剧情与幕后概念" },
+    { "code": "S3", "rank": 3, "label": "完全揭示", "desc": "完整结局与全部手稿" }
+  ],
+  "featured_exhibits": [
+    {
+      "id": "demo-hero-aurora",
+      "wing_id": "outer-wilds",
+      "room_id": "ow_demo_keyart",
+      "room_title": "序厅 · 极光双星",
+      "title": "极光篝火与远航探测器",
+      "filename": "eridani_aurora_hero.jpg",
+      "media_kind": "image",
+      "url": "/curated/eridani_aurora_hero.jpg",
+      "thumb_url": "/curated/eridani_aurora_hero.jpg",
+      "resolution": "Curated Original",
+      "format": "JPG",
+      "spoiler_level": "S0",
+      "author": "Eridani Archive (Demo Asset)"
+    },
+    {
+      "id": "demo-phm-window",
+      "wing_id": "project-hail-mary",
+      "room_id": "phm_demo_vista",
+      "room_title": "深空 · 天仓五舷窗",
+      "title": "三联曲面舷窗外的极光星海",
+      "filename": "hail_mary_aurora_window.jpg",
+      "media_kind": "image",
+      "url": "/curated/hail_mary_aurora_window.jpg",
+      "thumb_url": "/curated/hail_mary_aurora_window.jpg",
+      "resolution": "Curated Original",
+      "format": "JPG",
+      "spoiler_level": "S0",
+      "author": "Eridani Archive (Demo Asset)"
+    },
+    {
+      "id": "demo-conv-emblem",
+      "wing_id": "convergence",
+      "room_id": "conv_demo_emblem",
+      "room_title": "特展 · 波江座徽章",
+      "title": "黄铜星盘与密纹黑胶徽章",
+      "filename": "eridani_emblem_art.jpg",
+      "media_kind": "image",
+      "url": "/curated/eridani_emblem_art.jpg",
+      "thumb_url": "/curated/eridani_emblem_art.jpg",
+      "resolution": "Curated Original",
+      "format": "JPG",
+      "spoiler_level": "S0",
+      "author": "Eridani Archive (Demo Asset)"
+    }
+  ],
+  "wings": {
+    "outer-wilds": {
+      "id": "outer-wilds",
+      "number": "GALLERY 01",
+      "title": "星际拓荒 · 微型太阳系",
+      "en": "Outer Wilds · Demo Wing",
+      "composer": "Tribute to Andrew Prahlow",
+      "accent": "#f09747",
+      "hero_image": "/curated/eridani_aurora_hero.jpg",
+      "cover_url": "/curated/eridani_aurora_hero.jpg",
+      "preface": "开源演示模式不包含第三方原声与官方素材。你可以在此自由体验 3D 实体卡带盒、光盘彩虹衍射、NASA/Poly Haven 3D 模型与多模式画廊；通过 --media-root 挂载自有素材库即可还原完整私人展馆。",
+      "rooms": [
+        {
+          "id": "ow_demo_keyart",
+          "title": "原创演示主视觉",
+          "en": "Curated Demo Key Art",
+          "accent": "#f09747",
+          "blurb": "仓库自带的无版权原创太空探索视觉图，供开源演示与布局校验使用。",
+          "rec_track_id": "outer-wilds-track-01",
+          "count": 2
+        }
+      ],
+      "exhibits": [
+        {
+          "id": "demo-hero-aurora",
+          "wing_id": "outer-wilds",
+          "room_id": "ow_demo_keyart",
+          "room_title": "原创演示主视觉",
+          "title": "极光篝火与远航探测器",
+          "filename": "eridani_aurora_hero.jpg",
+          "media_kind": "image",
+          "url": "/curated/eridani_aurora_hero.jpg",
+          "thumb_url": "/curated/eridani_aurora_hero.jpg",
+          "resolution": "Curated Original",
+          "format": "JPG",
+          "spoiler_level": "S0",
+          "author": "Eridani Archive (Demo Asset)"
+        },
+        {
+          "id": "demo-ow-emblem",
+          "wing_id": "outer-wilds",
+          "room_id": "ow_demo_keyart",
+          "room_title": "原创演示主视觉",
+          "title": "星轨刻度与密纹唱片图腾",
+          "filename": "eridani_emblem_art.jpg",
+          "media_kind": "image",
+          "url": "/curated/eridani_emblem_art.jpg",
+          "thumb_url": "/curated/eridani_emblem_art.jpg",
+          "resolution": "Curated Original",
+          "format": "JPG",
+          "spoiler_level": "S0",
+          "author": "Eridani Archive (Demo Asset)"
+        }
+      ],
+      "tracks": [
+        {
+          "id": "outer-wilds-track-01",
+          "track_no": 1,
+          "title": "Timber Hearth (Demo Soundscape)",
+          "artist": "Local Archive Slot",
+          "album": "Demo · Mount your own OST via --media-root",
+          "wing_id": "outer-wilds",
+          "format": "SYNTH DEMO",
+          "duration_str": "Ambient",
+          "note": "演示模式自动切换为 Web Audio 实时合成的温暖篝火环境声景。",
+          "spoiler_level": "S0",
+          "audio_url": "",
+          "cover_url": "/curated/eridani_aurora_hero.jpg"
+        }
+      ],
+      "curated_walk": {
+        "essays": [
+          {
+            "num": "NOTE 01",
+            "title": "程序化 3D 实体藏品展柜",
+            "body": "本项目的核心技术模块之一：无需任何外部建模文件，完全用 Three.js 几何体与 Canvas/GLSL 程序化贴图构建出 Switch 卡带盒、可弹出镀金触点卡带与薄膜干涉彩虹光盘。",
+            "track_id": "outer-wilds-track-01",
+            "track_label": "开启篝火声景体验"
+          },
+          {
+            "num": "NOTE 02",
+            "title": "双模式本地流媒体架构",
+            "body": "未挂载素材时零 404 开箱即用；挂载自有本地目录（--media-root 或 ERIDANI_MEDIA_ROOT）后，零依赖 Python server.py 与 Electron 主进程均提供完整 HTTP Range 流式支持。",
+            "track_id": "project-hail-mary-track-01",
+            "track_label": "切换飞船舱鸣声景"
+          },
+          {
+            "num": "NOTE 03",
+            "title": "无剧透分级策展机制",
+            "body": "所有展品与音轨均可配置 S0–S3 剧透等级，初次体验者可停留在 S0 安全区，随时按进度逐级解锁幕后手稿与概念原画。",
+            "track_id": "convergence-v7",
+            "track_label": "开启波江座极光谐波"
+          }
+        ],
+        "world_postcards": [],
+        "comparison_pairs": []
+      }
+    },
+    "project-hail-mary": {
+      "id": "project-hail-mary",
+      "number": "GALLERY 02",
+      "title": "挽救计划 · 深空舷窗",
+      "en": "Project Hail Mary · Demo Wing",
+      "composer": "Tribute to Daniel Pemberton",
+      "accent": "#6eb5cc",
+      "hero_image": "/curated/hail_mary_aurora_window.jpg",
+      "cover_url": "/curated/hail_mary_aurora_window.jpg",
+      "preface": "收录 NASA 3D Resources 公开领域 EVA 宇航员与詹姆斯·韦布望远镜真实高精度 GLB 模型，支持 360° 自由旋转与材质光影检视。",
+      "rooms": [
+        {
+          "id": "phm_demo_vista",
+          "title": "深空舷窗演示馆",
+          "en": "Deep Space Vista",
+          "accent": "#6eb5cc",
+          "blurb": "三联舷窗眺望极光与流星轨迹的原创演示视觉。",
+          "rec_track_id": "project-hail-mary-track-01",
+          "count": 2
+        }
+      ],
+      "exhibits": [
+        {
+          "id": "demo-phm-window",
+          "wing_id": "project-hail-mary",
+          "room_id": "phm_demo_vista",
+          "room_title": "深空舷窗演示馆",
+          "title": "三联曲面舷窗外的极光星海",
+          "filename": "hail_mary_aurora_window.jpg",
+          "media_kind": "image",
+          "url": "/curated/hail_mary_aurora_window.jpg",
+          "thumb_url": "/curated/hail_mary_aurora_window.jpg",
+          "resolution": "Curated Original",
+          "format": "JPG",
+          "spoiler_level": "S0",
+          "author": "Eridani Archive (Demo Asset)"
+        },
+        {
+          "id": "demo-phm-aurora",
+          "wing_id": "project-hail-mary",
+          "room_id": "phm_demo_vista",
+          "room_title": "深空舷窗演示馆",
+          "title": "星际航道与远方恒星",
+          "filename": "eridani_aurora_hero.jpg",
+          "media_kind": "image",
+          "url": "/curated/eridani_aurora_hero.jpg",
+          "thumb_url": "/curated/eridani_aurora_hero.jpg",
+          "resolution": "Curated Original",
+          "format": "JPG",
+          "spoiler_level": "S0",
+          "author": "Eridani Archive (Demo Asset)"
+        }
+      ],
+      "tracks": [
+        {
+          "id": "project-hail-mary-track-01",
+          "track_no": 1,
+          "title": "Tau Ceti Arrival (Demo Soundscape)",
+          "artist": "Local Archive Slot",
+          "album": "Demo · Mount your own OST via --media-root",
+          "wing_id": "project-hail-mary",
+          "format": "SYNTH DEMO",
+          "duration_str": "Ambient",
+          "note": "演示模式自动切换为 Web Audio 实时合成的深空飞船舱鸣。",
+          "spoiler_level": "S0",
+          "audio_url": "",
+          "cover_url": "/curated/hail_mary_aurora_window.jpg"
+        }
+      ],
+      "curated_walk": {
+        "essays": [
+          {
+            "num": "TECH 01",
+            "title": "NASA 真实航天器 GLB 展台",
+            "body": "直接加载官方高精度公有领域 GLB 模型（宇航服、韦布望远镜、登月舱、旅行者号、70 米深空天线）及 Poly Haven 2K 扫描道具。",
+            "track_id": "project-hail-mary-track-01",
+            "track_label": "切换飞船舱鸣"
+          },
+          {
+            "num": "TECH 02",
+            "title": "铜版纸精装翻页画册器",
+            "body": "内置基于 PDF.js 与 page-flip 的 ArtbookFlipReader 组件，支持大体积画册流式按需加载及 Web Audio 合成翻页微声。",
+            "track_id": "outer-wilds-track-01",
+            "track_label": "切换炉边篝火"
+          },
+          {
+            "num": "TECH 03",
+            "title": "Electron 绿色便携桌面端",
+            "body": "提供开箱即用的桌面端封装，内建本地 HTTP Range 服务器，数据与缓存优先写入便携目录。",
+            "track_id": "convergence-v7",
+            "track_label": "切换极光谐波"
+          }
+        ],
+        "comparison_pairs": [],
+        "filmstrip": []
+      }
+    },
+    "convergence": {
+      "id": "convergence",
+      "number": "SPECIAL WING",
+      "title": "信号交汇特展",
+      "en": "Convergence · Vinyl Listening Room",
+      "composer": "98 BPM · A Major Tribute Concept",
+      "accent": "#dfb15b",
+      "hero_image": "/curated/eridani_aurora_hero.jpg",
+      "cover_url": "/curated/eridani_emblem_art.jpg",
+      "disc_art": "/curated/eridani_emblem_art.jpg",
+      "preface": "拟真直驱黑胶唱机试听室、四幕声画时间轴、180g 封套抽拉 3D 检视与星海弹幕共鸣墙。演示模式内置实时 Web Audio A 大调极光谐波合成体验。",
+      "mashup_track": {
+        "id": "convergence-v7",
+        "track_no": 1,
+        "title": "40 Eridani Aurora Harmonic (Demo Synth)",
+        "artist": "Web Audio Synthesizer",
+        "album": "Demo · Mount your own master via --media-root",
+        "wing_id": "convergence",
+        "format": "SYNTH DEMO",
+        "duration_str": "Ambient",
+        "note": "未挂载本地音频文件时，自动触发 Web Audio 实时合成的 A 大调极光谐波。",
+        "spoiler_level": "S0",
+        "audio_url": "",
+        "cover_url": "/curated/eridani_emblem_art.jpg"
+      },
+      "acts": [
+        {
+          "act": "ACT I",
+          "title": "炉边信号初响",
+          "start": 0,
+          "end": 42,
+          "range_str": "00:00 – 00:42",
+          "lufs": "Demo Slot",
+          "rms": "A Major",
+          "desc": "木制发射台旁的松林篝火与第一声信号镜回响（挂载本地混音母带后支持点击精准落针）。",
+          "accent": "amber"
+        },
+        {
+          "act": "ACT II",
+          "title": "天仓五轨道对接",
+          "start": 42,
+          "end": 88,
+          "range_str": "00:42 – 01:28",
+          "lufs": "Demo Slot",
+          "rms": "98 BPM",
+          "desc": "穿过 12 光年的寂静深空，在弦乐与脉冲的律动里完成异星文明的第一次握拳致意。",
+          "accent": "cerulean"
+        },
+        {
+          "act": "ACT III",
+          "title": "双曲声部对话",
+          "start": 88,
+          "end": 122,
+          "range_str": "01:28 – 02:02",
+          "lufs": "Demo Slot",
+          "rms": "Harmony",
+          "desc": "两段跨越星系的主题旋律在同一调性与速度下交织呼应。",
+          "accent": "gold"
+        },
+        {
+          "act": "ACT IV",
+          "title": "星海交汇终章",
+          "start": 122,
+          "end": 180,
+          "range_str": "02:02 – 03:00",
+          "lufs": "Demo Slot",
+          "rms": "Finale",
+          "desc": "极光渐亮，流星掠过穹顶，所有回响汇入同一片 40 Eridani 星海。",
+          "accent": "gold"
+        }
+      ],
+      "comments": [
+        {
+          "id": "demo-c1",
+          "nickname": "开源演示访客",
+          "content": "欢迎来到《去波江座》开源演示版！鼠标悬停弹幕可定格，点击即可展开出处详情。",
+          "date_str": "2026-12",
+          "source_label": "Demo · Eridani Archive",
+          "accent": "gold"
+        },
+        {
+          "id": "demo-c2",
+          "nickname": "深空旅人",
+          "content": "按 D 键可以切换弹幕密度，按 M 键召唤极光流星雨，按 ? 查看全部快捷键。",
+          "date_str": "2026-12",
+          "source_label": "Demo · Eridani Archive",
+          "accent": "amber"
+        },
+        {
+          "id": "demo-c3",
+          "nickname": "天仓五观测员",
+          "content": "3D 展柜里的 Switch 卡带可以开盒取出，背面金手指触点和光盘彩虹衍射都是纯代码渲染！",
+          "date_str": "2026-12",
+          "source_label": "Demo · Eridani Archive",
+          "accent": "cerulean"
+        },
+        {
+          "id": "demo-c4",
+          "nickname": "黑胶爱好者",
+          "content": "通过 python server.py --media-root <你的本地素材目录> 即可挂载私人音画典藏库。",
+          "date_str": "2026-12",
+          "source_label": "Demo · Eridani Archive",
+          "accent": "gold"
+        },
+        {
+          "id": "demo-c5",
+          "nickname": "航天模型迷",
+          "content": "三维博物馆里的宇航服、韦布望远镜、登月舱和旅行者号全部来自 NASA 官方 Public Domain 模型。",
+          "date_str": "2026-12",
+          "source_label": "Demo · Eridani Archive",
+          "accent": "cerulean"
+        },
+        {
+          "id": "demo-c6",
+          "nickname": "篝火守望者",
+          "content": "愿你在每一个循环里，都能带着好奇心向未知出发。",
+          "date_str": "2026-12",
+          "source_label": "Demo · Eridani Archive",
+          "accent": "amber"
+        }
+      ],
+      "exhibits": [
+        {
+          "id": "demo-conv-emblem",
+          "wing_id": "convergence",
+          "room_id": "conv_demo_emblem",
+          "room_title": "特展 · 波江座徽章",
+          "title": "黄铜星盘与密纹黑胶徽章",
+          "filename": "eridani_emblem_art.jpg",
+          "media_kind": "image",
+          "url": "/curated/eridani_emblem_art.jpg",
+          "thumb_url": "/curated/eridani_emblem_art.jpg",
+          "resolution": "Curated Original",
+          "format": "JPG",
+          "spoiler_level": "S0",
+          "author": "Eridani Archive (Demo Asset)"
+        },
+        {
+          "id": "demo-conv-aurora",
+          "wing_id": "convergence",
+          "room_id": "conv_demo_emblem",
+          "room_title": "特展 · 波江座徽章",
+          "title": "波江座极光双星交汇序幕",
+          "filename": "eridani_aurora_hero.jpg",
+          "media_kind": "image",
+          "url": "/curated/eridani_aurora_hero.jpg",
+          "thumb_url": "/curated/eridani_aurora_hero.jpg",
+          "resolution": "Curated Original",
+          "format": "JPG",
+          "spoiler_level": "S0",
+          "author": "Eridani Archive (Demo Asset)"
+        }
+      ],
+      "specs": {
+        "duration": "Demo Mode",
+        "key": "A Major",
+        "bpm": "98.00",
+        "lufs": "Web Audio Synth",
+        "true_peak": "Zero Assets",
+        "overlap": "Dual Mode",
+        "stems": "Local Mount Ready"
+      }
+    }
+  },
+  "all_tracks": [
+    {
+      "id": "convergence-v7",
+      "track_no": 1,
+      "title": "40 Eridani Aurora Harmonic (Demo Synth)",
+      "artist": "Web Audio Synthesizer",
+      "album": "Demo · Mount your own master via --media-root",
+      "wing_id": "convergence",
+      "format": "SYNTH DEMO",
+      "duration_str": "Ambient",
+      "note": "未挂载本地音频文件时，自动触发 Web Audio 实时合成的 A 大调极光谐波。",
+      "spoiler_level": "S0",
+      "audio_url": "",
+      "cover_url": "/curated/eridani_emblem_art.jpg"
+    },
+    {
+      "id": "outer-wilds-track-01",
+      "track_no": 1,
+      "title": "Timber Hearth (Demo Soundscape)",
+      "artist": "Local Archive Slot",
+      "album": "Demo · Mount your own OST via --media-root",
+      "wing_id": "outer-wilds",
+      "format": "SYNTH DEMO",
+      "duration_str": "Ambient",
+      "note": "演示模式自动切换为 Web Audio 实时合成的温暖篝火环境声景。",
+      "spoiler_level": "S0",
+      "audio_url": "",
+      "cover_url": "/curated/eridani_aurora_hero.jpg"
+    },
+    {
+      "id": "project-hail-mary-track-01",
+      "track_no": 1,
+      "title": "Tau Ceti Arrival (Demo Soundscape)",
+      "artist": "Local Archive Slot",
+      "album": "Demo · Mount your own OST via --media-root",
+      "wing_id": "project-hail-mary",
+      "format": "SYNTH DEMO",
+      "duration_str": "Ambient",
+      "note": "演示模式自动切换为 Web Audio 实时合成的深空飞船舱鸣。",
+      "spoiler_level": "S0",
+      "audio_url": "",
+      "cover_url": "/curated/hail_mary_aurora_window.jpg"
+    }
+  ]
+}

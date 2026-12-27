@@ -1,0 +1,324 @@
+@import "tailwindcss";
+
+:root,
+html {
+  /*
+   * 《星际拓荒》×《挽救计划》克制双星策展色板：
+   * - 基底：深空松林靛蓝 / 星舰石板灰蓝（告别纯黑与黑金）
+   * - 表面：清透银蓝柔磨玻璃（让动态流动星海与佩特罗瓦线柔和透出）
+   * - 点缀：炉木篝火橘 (#e28743) / 天仓五·挪麦冰青 (#6eb5cc) / 佩特罗瓦珊瑚红 (#d96846)
+   */
+  --bg-canvas: #0b1320;
+  --bg-elevated: rgba(17, 27, 42, 0.72);
+  --bg-elevated-solid: #111c2c;
+  --bg-subtle: rgba(154, 190, 220, 0.085);
+  --bg-media: #0f1928;
+
+  --ink-primary: #eff3f7;
+  --ink-secondary: #b4c3d3;
+  --ink-muted: #7d91a8;
+  --ink-faint: #51647a;
+
+  --hairline: rgba(182, 210, 234, 0.14);
+  --hairline-strong: rgba(182, 210, 234, 0.28);
+
+  /* 作品核心克制强调色 */
+  --accent-amber: #e28743; /* 星际拓荒 · 炉木篝火橘 */
+  --accent-amber-soft: rgba(226, 135, 67, 0.16);
+  --accent-cerulean: #6eb5cc; /* 挪麦星芒青 / 天仓五冰青 */
+  --accent-cerulean-soft: rgba(110, 181, 204, 0.16);
+  --accent-petrova: #d96846; /* 挽救计划 · 佩特罗瓦余烬珊瑚红 */
+  --accent-petrova-soft: rgba(217, 104, 70, 0.16);
+  /* 兼容旧变量名：映射为温润天仓五冰青星光，不再使用土豪金 */
+  --accent-gold: #7cc0d6;
+  --accent-gold-soft: rgba(124, 192, 214, 0.16);
+
+  --wing-accent: var(--accent-cerulean);
+  --wing-accent-soft: var(--accent-cerulean-soft);
+  --btn-primary-bg: #eaf1f7;
+  --btn-primary-ink: #0b1320;
+  --btn-primary-shadow: rgba(140, 192, 224, 0.28);
+
+  /* 雾面银蓝柔毛玻璃光学令牌（通透轻盈、克制冷白边缘高光） */
+  --glass-fill: rgba(16, 26, 40, 0.54);
+  --glass-fill-strong: rgba(14, 23, 36, 0.78);
+  --glass-fill-hover: rgba(24, 38, 58, 0.7);
+  --glass-border: rgba(188, 216, 240, 0.18);
+  --glass-outer-ring: rgba(4, 9, 16, 0.52);
+  --glass-specular: linear-gradient(
+    135deg,
+    rgba(232, 244, 255, 0.28) 0%,
+    rgba(164, 202, 232, 0.08) 36%,
+    rgba(255, 255, 255, 0.015) 68%,
+    rgba(164, 202, 232, 0.14) 100%
+  );
+  --glass-shadow:
+    0 18px 44px -14px rgba(3, 8, 16, 0.62),
+    0 4px 16px -4px rgba(3, 8, 16, 0.4),
+    inset 0 1px 0 0 rgba(226, 240, 252, 0.18),
+    inset 0 -1px 0 0 rgba(164, 202, 232, 0.05);
+
+  --card-shadow:
+    0 1px 2px rgba(3, 8, 16, 0.3),
+    0 18px 40px -18px rgba(3, 8, 16, 0.62),
+    inset 0 1px 0 0 rgba(222, 238, 252, 0.1);
+  --card-shadow-hover:
+    0 8px 24px rgba(3, 8, 16, 0.44),
+    0 28px 56px -22px rgba(3, 8, 16, 0.74),
+    0 0 28px -14px rgba(124, 192, 214, 0.24),
+    inset 0 1px 0 0 rgba(226, 240, 252, 0.18);
+}
+
+/* 各展厅克制主题呼应（仅微调主强调色，保持整体统一安静） */
+html[data-wing="outer-wilds"] {
+  --wing-accent: var(--accent-amber);
+  --wing-accent-soft: var(--accent-amber-soft);
+  --btn-primary-bg: #e89452;
+  --btn-primary-ink: #12100d;
+  --btn-primary-shadow: rgba(226, 135, 67, 0.34);
+}
+html[data-wing="project-hail-mary"] {
+  --wing-accent: var(--accent-cerulean);
+  --wing-accent-soft: var(--accent-cerulean-soft);
+  --btn-primary-bg: #e6eff6;
+  --btn-primary-ink: #0b1320;
+  --btn-primary-shadow: rgba(110, 181, 204, 0.32);
+}
+html[data-wing="convergence"] {
+  --wing-accent: #82c2d6;
+  --wing-accent-soft: rgba(130, 194, 214, 0.16);
+  --btn-primary-bg: #eaf1f7;
+  --btn-primary-ink: #0b1320;
+  --btn-primary-shadow: rgba(130, 194, 214, 0.28);
+}
+html[data-wing="observatory"] {
+  --wing-accent: var(--accent-cerulean);
+  --wing-accent-soft: var(--accent-cerulean-soft);
+  --btn-primary-bg: #eaf1f7;
+  --btn-primary-ink: #0b1320;
+  --btn-primary-shadow: rgba(140, 192, 224, 0.28);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-family:
+    "SF Pro Text", "SF Pro Display", -apple-system, BlinkMacSystemFont, "Inter",
+    "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  color-scheme: dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: transparent;
+  color: var(--ink-primary);
+  overflow-x: hidden;
+}
+
+#root {
+  position: relative;
+  min-height: 100vh;
+}
+
+.font-editorial {
+  font-family:
+    "Cormorant Garamond", "Noto Serif SC", "Songti SC", "STSong", Georgia, serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer components {
+  /* 核心清透银蓝柔毛玻璃材质（纯 GPU backdrop-filter） */
+  .liquid-glass {
+    position: relative;
+    background: var(--glass-fill);
+    backdrop-filter: blur(20px) saturate(135%);
+    -webkit-backdrop-filter: blur(20px) saturate(135%);
+    border: 1px solid var(--glass-border);
+    box-shadow:
+      0 0 0 0.5px var(--glass-outer-ring),
+      var(--glass-shadow);
+    transition:
+      background-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .liquid-glass::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: var(--glass-specular);
+    -webkit-mask:
+      linear-gradient(#fff 0 0) content-box,
+      linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0.85;
+  }
+
+  .liquid-glass-strong {
+    background: var(--glass-fill-strong);
+  }
+
+  /* 展馆磨玻璃卡片（通透轻盈，让后方流动星海与佩特罗瓦弧光隐约呼吸） */
+  .museum-card {
+    background: linear-gradient(
+      155deg,
+      rgba(20, 32, 49, 0.6) 0%,
+      rgba(13, 22, 35, 0.68) 100%
+    );
+    backdrop-filter: blur(18px) saturate(128%);
+    -webkit-backdrop-filter: blur(18px) saturate(128%);
+    border: 1px solid var(--hairline);
+    box-shadow: var(--card-shadow);
+    transition:
+      transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.32s ease;
+  }
+
+  .museum-card:hover {
+    box-shadow: var(--card-shadow-hover);
+    border-color: var(--hairline-strong);
+  }
+
+  /* 展厅主强调按钮（保留 .btn-gold 类名以兼容全站引用，改为克制星光白 / 篝火橘） */
+  .btn-gold {
+    background: var(--btn-primary-bg);
+    color: var(--btn-primary-ink);
+    box-shadow:
+      0 8px 24px -8px var(--btn-primary-shadow),
+      inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    transition: transform 0.22s ease, box-shadow 0.25s ease, filter 0.22s ease;
+  }
+  .btn-gold:hover {
+    filter: brightness(1.06);
+    box-shadow:
+      0 12px 30px -8px var(--btn-primary-shadow),
+      inset 0 1px 0 rgba(255, 255, 255, 0.85);
+  }
+}
+
+/* 细微银蓝滚动条 */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(164, 200, 228, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(164, 200, 228, 0.42);
+}
+
+/* 黑胶慢速匀速旋转 */
+@keyframes slow-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.animate-vinyl-spin {
+  animation: slow-spin 22s linear infinite;
+}
+.animate-vinyl-paused {
+  animation-play-state: paused;
+}
+
+/* 胶片暗房灯桌齿孔 */
+.film-sprockets {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0px,
+    transparent 12px,
+    rgba(164, 200, 228, 0.22) 12px,
+    rgba(164, 200, 228, 0.22) 24px
+  );
+}
+
+/* 图片加载微光骨架 */
+@keyframes shimmer-gold {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+.skeleton-gold {
+  background: linear-gradient(
+    90deg,
+    rgba(18, 30, 46, 0.9) 25%,
+    rgba(130, 184, 214, 0.14) 50%,
+    rgba(18, 30, 46, 0.9) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer-gold 1.8s ease-in-out infinite;
+}
+
+/* 剧透遮罩 */
+.spoiler-blur {
+  filter: blur(22px) saturate(0.72);
+  transform: scale(1.06);
+}
+
+/* Electron 原生无框窗口拖拽支持 */
+.desktop-drag {
+  -webkit-app-region: drag;
+}
+.desktop-no-drag {
+  -webkit-app-region: no-drag;
+}
+
+/* 精装翻页画册书页纸纹质感 */
+.artbook-page {
+  background-image: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.03) 0%,
+    rgba(255, 255, 255, 0.25) 12%,
+    rgba(255, 255, 255, 0) 50%,
+    rgba(0, 0, 0, 0.04) 100%
+  );
+}
+
+/* 全馆星海弹幕 GPU 丝滑横滑（悬停即停，零重排开销） */
+@keyframes danmaku-fly {
+  from {
+    transform: translate3d(105vw, 0, 0);
+  }
+  to {
+    transform: translate3d(-120%, 0, 0);
+  }
+}
+
+.danmaku-item {
+  animation-name: danmaku-fly;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+  will-change: transform;
+}
+
+.danmaku-item:hover {
+  animation-play-state: paused;
+  z-index: 30;
+}
